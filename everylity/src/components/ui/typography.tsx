@@ -38,3 +38,7 @@ export function P({ children, className }: IProps) {
 export function CHeader({ children }: IProps) {
   return <h1 className="scroll-m-20 pb-2 sm:text-5xl text-3xl font-semibold tracking-tight first:mt-0">{children}</h1>;
 }
+
+export function CSmall({ children }: IProps) {
+  return <small className="text-xs leading-none font-normal">{children}</small>;
+}
