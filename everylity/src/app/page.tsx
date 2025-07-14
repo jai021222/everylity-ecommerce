@@ -1,10 +1,10 @@
 import { Button } from '@/components/ui/button';
+import { H1 } from '@/components/ui/typography';
 
 export default function Home() {
   return (
     <main>
-      <h1 className="text-4xl">Hai</h1>
-      <h1 className="scroll-m-20 text-center text-4xl font-extrabold tracking-tight text-balance">Hello World</h1>
+      <H1>Hello World</H1>
       <Button>Click</Button>
     </main>
   );
