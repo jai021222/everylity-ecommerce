@@ -16,7 +16,7 @@ import { H1 } from './ui/typography';
 
 export default function Navbar() {
   return (
-    <NavigationMenu viewport={false} className="bg-white sticky top-0 shadow-sm transition-[color,box-shadow]">
+    <NavigationMenu viewport={false} className="bg-white sticky top-0 shadow-sm transition-[color,box-shadow] z-50">
       <NavigationMenuList className="w-screen h-14 flex justify-between px-32">
         <NavigationMenuItem>
           <NavigationMenuTrigger>
@@ -33,6 +33,11 @@ export default function Navbar() {
                 <NavigationMenuLink asChild>
                   <Link href="#" className="flex-row items-center gap-2">
                     All Products
+                  </Link>
+                </NavigationMenuLink>
+                <NavigationMenuLink asChild>
+                  <Link href="#" className="flex-row items-center gap-2">
+                    About us
                   </Link>
                 </NavigationMenuLink>
               </li>

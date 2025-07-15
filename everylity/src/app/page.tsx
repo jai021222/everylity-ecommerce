@@ -1,14 +1,28 @@
-import { Button } from '@/components/ui/button';
 import { H1 } from '@/components/ui/typography';
 import { Card, CardContent } from '@/components/ui/card';
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from '@/components/ui/carousel';
 import ProductCard from '@/components/ProductCard';
 import Navbar from '@/components/Navbar';
+import HeroBanner from '@/components/HeroBanner';
 
 export default function Home() {
   return (
-    <main className="flex flex-col items-center">
+    <main className="flex flex-col items-center px-28 w-screen">
       <Navbar />
+      <HeroBanner image="https://images.unsplash.com/photo-1588345921523-c2dcdb7f1dcd?w=800&dpr=2&q=80" title="Test" />
+
+      <H1>Hello World</H1>
+
+      <div className="flex gap-2 w-full flex-wrap">
+        <ProductCard />
+        <ProductCard />
+        <ProductCard />
+        <ProductCard />
+        <ProductCard />
+        <ProductCard />
+        <ProductCard />
+        <ProductCard />
+      </div>
 
       <Carousel className="w-56">
         <CarouselContent>
@@ -27,20 +41,6 @@ export default function Home() {
         <CarouselPrevious />
         <CarouselNext />
       </Carousel>
-
-      <H1>Hello World</H1>
-      <Button>Click</Button>
-
-      <div className="flex gap-2 w-full flex-wrap">
-        <ProductCard />
-        <ProductCard />
-        <ProductCard />
-        <ProductCard />
-        <ProductCard />
-        <ProductCard />
-        <ProductCard />
-        <ProductCard />
-      </div>
     </main>
   );
 }
