@@ -4,6 +4,7 @@ import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious
 import ProductCard from '@/components/ProductCard';
 import Navbar from '@/components/Navbar';
 import HeroBanner from '@/components/HeroBanner';
+import Footer from '@/components/Footer';
 
 export default function Home() {
   return (
@@ -41,6 +42,8 @@ export default function Home() {
         <CarouselPrevious />
         <CarouselNext />
       </Carousel>
+
+      <Footer />
     </main>
   );
 }
