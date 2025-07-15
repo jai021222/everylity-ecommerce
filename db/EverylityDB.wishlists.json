@@ -1,0 +1,169 @@
+[{
+  "_id": {
+    "$oid": "6876cd623cbd8d6407ad78ec"
+  },
+  "userId": {
+    "$oid": "6876c4ba3cbd8d6407ad78a5"
+  },
+  "productId": {
+    "$oid": "6876caa73cbd8d6407ad78cb"
+  },
+  "createdAt": "2025-07-15T09:00:00Z",
+  "updatedAt": "2025-07-15T09:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "6876cd623cbd8d6407ad78ed"
+  },
+  "userId": {
+    "$oid": "6876c4ba3cbd8d6407ad78a5"
+  },
+  "productId": {
+    "$oid": "6876caa73cbd8d6407ad78d5"
+  },
+  "createdAt": "2025-07-15T09:05:00Z",
+  "updatedAt": "2025-07-15T09:05:00Z"
+},
+{
+  "_id": {
+    "$oid": "6876cd623cbd8d6407ad78ee"
+  },
+  "userId": {
+    "$oid": "6876c4ba3cbd8d6407ad78a5"
+  },
+  "productId": {
+    "$oid": "6876caa73cbd8d6407ad78d7"
+  },
+  "createdAt": "2025-07-15T09:10:00Z",
+  "updatedAt": "2025-07-15T09:10:00Z"
+},
+{
+  "_id": {
+    "$oid": "6876cd623cbd8d6407ad78ef"
+  },
+  "userId": {
+    "$oid": "6876c4ba3cbd8d6407ad78a6"
+  },
+  "productId": {
+    "$oid": "6876caa73cbd8d6407ad78cd"
+  },
+  "createdAt": "2025-07-14T10:00:00Z",
+  "updatedAt": "2025-07-14T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "6876cd623cbd8d6407ad78f0"
+  },
+  "userId": {
+    "$oid": "6876c4ba3cbd8d6407ad78a6"
+  },
+  "productId": {
+    "$oid": "6876caa73cbd8d6407ad78ce"
+  },
+  "createdAt": "2025-07-14T10:05:00Z",
+  "updatedAt": "2025-07-14T10:05:00Z"
+},
+{
+  "_id": {
+    "$oid": "6876cd623cbd8d6407ad78f1"
+  },
+  "userId": {
+    "$oid": "6876c4ba3cbd8d6407ad78a7"
+  },
+  "productId": {
+    "$oid": "6876caa73cbd8d6407ad78cf"
+  },
+  "createdAt": "2025-07-13T08:30:00Z",
+  "updatedAt": "2025-07-13T08:30:00Z"
+},
+{
+  "_id": {
+    "$oid": "6876cd623cbd8d6407ad78f2"
+  },
+  "userId": {
+    "$oid": "6876c4ba3cbd8d6407ad78a7"
+  },
+  "productId": {
+    "$oid": "6876caa73cbd8d6407ad78d1"
+  },
+  "createdAt": "2025-07-13T08:35:00Z",
+  "updatedAt": "2025-07-13T08:35:00Z"
+},
+{
+  "_id": {
+    "$oid": "6876cd623cbd8d6407ad78f3"
+  },
+  "userId": {
+    "$oid": "6876c4ba3cbd8d6407ad78a7"
+  },
+  "productId": {
+    "$oid": "6876caa73cbd8d6407ad78d6"
+  },
+  "createdAt": "2025-07-13T08:40:00Z",
+  "updatedAt": "2025-07-13T08:40:00Z"
+},
+{
+  "_id": {
+    "$oid": "6876cd623cbd8d6407ad78f4"
+  },
+  "userId": {
+    "$oid": "6876c4ba3cbd8d6407ad78a8"
+  },
+  "productId": {
+    "$oid": "6876caa73cbd8d6407ad78d0"
+  },
+  "createdAt": "2025-07-12T11:00:00Z",
+  "updatedAt": "2025-07-12T11:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "6876cd623cbd8d6407ad78f5"
+  },
+  "userId": {
+    "$oid": "6876c4ba3cbd8d6407ad78a8"
+  },
+  "productId": {
+    "$oid": "6876caa73cbd8d6407ad78d3"
+  },
+  "createdAt": "2025-07-12T11:05:00Z",
+  "updatedAt": "2025-07-12T11:05:00Z"
+},
+{
+  "_id": {
+    "$oid": "6876cd623cbd8d6407ad78f6"
+  },
+  "userId": {
+    "$oid": "6876c4ba3cbd8d6407ad78a9"
+  },
+  "productId": {
+    "$oid": "6876caa73cbd8d6407ad78d2"
+  },
+  "createdAt": "2025-07-11T14:15:00Z",
+  "updatedAt": "2025-07-11T14:15:00Z"
+},
+{
+  "_id": {
+    "$oid": "6876cd623cbd8d6407ad78f7"
+  },
+  "userId": {
+    "$oid": "6876c4ba3cbd8d6407ad78a9"
+  },
+  "productId": {
+    "$oid": "6876caa73cbd8d6407ad78cb"
+  },
+  "createdAt": "2025-07-11T14:20:00Z",
+  "updatedAt": "2025-07-11T14:20:00Z"
+},
+{
+  "_id": {
+    "$oid": "6876cd623cbd8d6407ad78f8"
+  },
+  "userId": {
+    "$oid": "6876c4ba3cbd8d6407ad78a9"
+  },
+  "productId": {
+    "$oid": "6876caa73cbd8d6407ad78e1"
+  },
+  "createdAt": "2025-07-11T14:25:00Z",
+  "updatedAt": "2025-07-11T14:25:00Z"
+}]

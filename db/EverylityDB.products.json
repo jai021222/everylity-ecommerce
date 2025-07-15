@@ -1,0 +1,819 @@
+[{
+  "_id": {
+    "$oid": "6876caa73cbd8d6407ad78cb"
+  },
+  "name": "Wireless Bluetooth Headphones",
+  "slug": "wireless-bluetooth-headphones",
+  "description": "High-quality wireless headphones with noise cancellation and 30-hour battery life",
+  "excerpt": "Premium wireless headphones with exceptional sound quality",
+  "price": 299000,
+  "tags": [
+    "electronics",
+    "audio",
+    "wireless",
+    "headphones"
+  ],
+  "thumbnail": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+  "images": [
+    "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+    "https://images.unsplash.com/photo-1583394838336-acd977736f90?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2084&q=80",
+    "https://images.unsplash.com/photo-1484704849700-f032a568e944?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2060&q=80",
+    "https://images.unsplash.com/photo-1546435770-a3e426bf472b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2065&q=80"
+  ],
+  "author": "Michael Johnson",
+  "createdAt": "2025-01-10T08:30:00Z",
+  "updatedAt": "2025-01-10T08:30:00Z"
+},
+{
+  "_id": {
+    "$oid": "6876caa73cbd8d6407ad78cc"
+  },
+  "name": "Organic Cotton T-Shirt",
+  "slug": "organic-cotton-t-shirt",
+  "description": "Soft and comfortable organic cotton t-shirt available in multiple colors",
+  "excerpt": "Eco-friendly cotton t-shirt with premium quality fabric",
+  "price": 89000,
+  "tags": [
+    "clothing",
+    "organic",
+    "cotton",
+    "t-shirt",
+    "fashion"
+  ],
+  "thumbnail": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2080&q=80",
+  "images": [
+    "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2080&q=80",
+    "https://images.unsplash.com/photo-1503341960582-b45751874cf0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+    "https://images.unsplash.com/photo-1576566588028-4147f3842f27?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2064&q=80"
+  ],
+  "author": "Sarah Williams",
+  "createdAt": "2025-01-09T14:15:00Z",
+  "updatedAt": "2025-01-09T14:15:00Z"
+},
+{
+  "_id": {
+    "$oid": "6876caa73cbd8d6407ad78cd"
+  },
+  "name": "Stainless Steel Water Bottle",
+  "slug": "stainless-steel-water-bottle",
+  "description": "Durable stainless steel water bottle with vacuum insulation keeps drinks cold for 24 hours",
+  "excerpt": "Premium insulated water bottle for daily hydration",
+  "price": 125000,
+  "tags": [
+    "drinkware",
+    "stainless-steel",
+    "insulated",
+    "eco-friendly"
+  ],
+  "thumbnail": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2087&q=80",
+  "images": [
+    "https://images.unsplash.com/photo-1602143407151-7111542de6e8?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2087&q=80",
+    "https://images.unsplash.com/photo-1523362628745-0c100150b504?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2126&q=80",
+    "https://images.unsplash.com/photo-1571068316344-75bc76f77890?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+    "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2129&q=80"
+  ],
+  "author": "David Chen",
+  "createdAt": "2025-01-08T11:20:00Z",
+  "updatedAt": "2025-01-08T11:20:00Z"
+},
+{
+  "_id": {
+    "$oid": "6876caa73cbd8d6407ad78ce"
+  },
+  "name": "Leather Laptop Bag",
+  "slug": "leather-laptop-bag",
+  "description": "Genuine leather laptop bag with multiple compartments for 15-inch laptops",
+  "excerpt": "Professional leather bag perfect for business and travel",
+  "price": 450000,
+  "tags": [
+    "bags",
+    "leather",
+    "laptop",
+    "professional",
+    "accessories"
+  ],
+  "thumbnail": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2129&q=80",
+  "images": [
+    "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2129&q=80",
+    "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2069&q=80",
+    "https://images.unsplash.com/photo-1506629905853-61b84d21e13d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+  ],
+  "author": "Emma Rodriguez",
+  "createdAt": "2025-01-07T16:45:00Z",
+  "updatedAt": "2025-01-07T16:45:00Z"
+},
+{
+  "_id": {
+    "$oid": "6876caa73cbd8d6407ad78cf"
+  },
+  "name": "Ceramic Coffee Mug Set",
+  "slug": "ceramic-coffee-mug-set",
+  "description": "Set of 4 handcrafted ceramic coffee mugs with unique glazed finish",
+  "excerpt": "Beautiful ceramic mugs perfect for your daily coffee ritual",
+  "price": 180000,
+  "tags": [
+    "kitchenware",
+    "ceramic",
+    "coffee",
+    "mugs",
+    "handcrafted"
+  ],
+  "thumbnail": "https://images.unsplash.com/photo-1514228742587-6b1558fcf93a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+  "images": [
+    "https://images.unsplash.com/photo-1514228742587-6b1558fcf93a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+    "https://images.unsplash.com/photo-1544787219-7f47ccb76574?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2041&q=80",
+    "https://images.unsplash.com/photo-1506629905853-61b84d21e13d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+    "https://images.unsplash.com/photo-1610875411015-f0c4d0c3b6c1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2071&q=80"
+  ],
+  "author": "James Thompson",
+  "createdAt": "2025-01-06T09:30:00Z",
+  "updatedAt": "2025-01-06T09:30:00Z"
+},
+{
+  "_id": {
+    "$oid": "6876caa73cbd8d6407ad78d0"
+  },
+  "name": "Fitness Resistance Bands",
+  "slug": "fitness-resistance-bands",
+  "description": "Set of 5 resistance bands with different strength levels for home workouts",
+  "excerpt": "Complete resistance band set for effective home fitness training",
+  "price": 95000,
+  "tags": [
+    "fitness",
+    "exercise",
+    "resistance-bands",
+    "home-workout",
+    "health"
+  ],
+  "thumbnail": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+  "images": [
+    "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+    "https://images.unsplash.com/photo-1538805060514-97d9cc17730c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2087&q=80",
+    "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+  ],
+  "author": "Lisa Garcia",
+  "createdAt": "2025-01-05T13:15:00Z",
+  "updatedAt": "2025-01-05T13:15:00Z"
+},
+{
+  "_id": {
+    "$oid": "6876caa73cbd8d6407ad78d1"
+  },
+  "name": "Wooden Cutting Board",
+  "slug": "wooden-cutting-board",
+  "description": "Premium bamboo cutting board with juice groove and non-slip feet",
+  "excerpt": "Eco-friendly bamboo cutting board for your kitchen",
+  "price": 75000,
+  "tags": [
+    "kitchenware",
+    "bamboo",
+    "cutting-board",
+    "eco-friendly",
+    "cooking"
+  ],
+  "thumbnail": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+  "images": [
+    "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?ixlib=rb-4.0.3&ixid=M3wxMjA7fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+    "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+    "https://images.unsplash.com/photo-1532298229144-0ec82110e1ce?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+    "https://images.unsplash.com/photo-1600585154220-2a45b54a1b22?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+  ],
+  "author": "Robert Martinez",
+  "createdAt": "2025-01-04T10:20:00Z",
+  "updatedAt": "2025-01-04T10:20:00Z"
+},
+{
+  "_id": {
+    "$oid": "6876caa73cbd8d6407ad78d2"
+  },
+  "name": "Smartphone Stand",
+  "slug": "smartphone-stand",
+  "description": "Adjustable aluminum smartphone stand compatible with all phone sizes",
+  "excerpt": "Elegant phone stand for desk and bedside use",
+  "price": 45000,
+  "tags": [
+    "accessories",
+    "phone",
+    "stand",
+    "aluminum",
+    "desk"
+  ],
+  "thumbnail": "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+  "images": [
+    "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+    "https://images.unsplash.com/photo-1523381294911-8d30d98e1ba9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+    "https://images.unsplash.com/photo-1593376854406-03a511b20f0d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+  ],
+  "author": "Amanda Lee",
+  "createdAt": "2025-01-03T15:45:00Z",
+  "updatedAt": "2025-01-03T15:45:00Z"
+},
+{
+  "_id": {
+    "$oid": "6876caa73cbd8d6407ad78d3"
+  },
+  "name": "Aromatherapy Candle Set",
+  "slug": "aromatherapy-candle-set",
+  "description": "Set of 3 natural soy wax candles with lavender, eucalyptus, and vanilla scents",
+  "excerpt": "Relaxing aromatherapy candles for stress relief and ambiance",
+  "price": 150000,
+  "tags": [
+    "candles",
+    "aromatherapy",
+    "soy-wax",
+    "relaxation",
+    "home-decor"
+  ],
+  "thumbnail": "https://images.unsplash.com/photo-1602874801006-aad255d7e0c6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2056&q=80",
+  "images": [
+    "https://images.unsplash.com/photo-1602874801006-aad255d7e0c6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2056&q=80",
+    "https://images.unsplash.com/photo-1578000623500-6a6b8e1ad553?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2056&q=80",
+    "https://images.unsplash.com/photo-1600585154216-60ae5a2295b0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2056&q=80",
+    "https://images.unsplash.com/photo-1593376854406-03a511b20f0d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+  ],
+  "author": "Christopher Davis",
+  "createdAt": "2025-01-02T12:30:00Z",
+  "updatedAt": "2025-01-02T12:30:00Z"
+},
+{
+  "_id": {
+    "$oid": "6876caa73cbd8d6407ad78d4"
+  },
+  "name": "Yoga Mat Premium",
+  "slug": "yoga-mat-premium",
+  "description": "High-quality TPE yoga mat with alignment lines and carrying strap",
+  "excerpt": "Non-slip yoga mat perfect for all yoga practices",
+  "price": 165000,
+  "tags": [
+    "fitness",
+    "yoga",
+    "mat",
+    "exercise",
+    "wellness"
+  ],
+  "thumbnail": "https://images.unsplash.com/photo-1544947950-fa07a98d237f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2080&q=80",
+  "images": [
+    "https://images.unsplash.com/photo-1544947950-fa07a98d237f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2080&q=80",
+    "https://images.unsplash.com/photo-1600585154216-60ae5a2295b0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2056&q=80",
+    "https://images.unsplash.com/photo-1578000623500-6a6b8e1ad553?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2056&q=80"
+  ],
+  "author": "Michelle Brown",
+  "createdAt": "2025-01-01T08:15:00Z",
+  "updatedAt": "2025-01-01T08:15:00Z"
+},
+{
+  "_id": {
+    "$oid": "6876caa73cbd8d6407ad78d5"
+  },
+  "name": "Wireless Charging Pad",
+  "slug": "wireless-charging-pad",
+  "description": "Fast wireless charging pad compatible with all Qi-enabled devices",
+  "excerpt": "Convenient wireless charging solution for your devices",
+  "price": 85000,
+  "tags": [
+    "electronics",
+    "wireless",
+    "charging",
+    "phone",
+    "technology"
+  ],
+  "thumbnail": "https://images.unsplash.com/photo-1609081219090-a6d81d3085bf?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2126&q=80",
+  "images": [
+    "https://images.unsplash.com/photo-1609081219090-a6d81d3085bf?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2126&q=80",
+    "https://images.unsplash.com/photo-1593376854406-03a511b20f0d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+    "https://images.unsplash.com/photo-1523381294911-8d30d98e1ba9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+    "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+  ],
+  "author": "Kevin Wilson",
+  "createdAt": "2024-12-31T14:20:00Z",
+  "updatedAt": "2024-12-31T14:20:00Z"
+},
+{
+  "_id": {
+    "$oid": "6876caa73cbd8d6407ad78d6"
+  },
+  "name": "Succulent Plant Collection",
+  "slug": "succulent-plant-collection",
+  "description": "Set of 6 mini succulent plants in decorative ceramic pots",
+  "excerpt": "Beautiful low-maintenance plants perfect for home decoration",
+  "price": 120000,
+  "tags": [
+    "plants",
+    "succulents",
+    "home-decor",
+    "ceramic",
+    "indoor"
+  ],
+  "thumbnail": "https://images.unsplash.com/photo-1459411552884-841db9b3cc2a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2102&q=80",
+  "images": [
+    "https://images.unsplash.com/photo-1459411552884-841db9b3cc2a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2102&q=80",
+    "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+    "https://images.unsplash.com/photo-1485955900006-10f4d324d411?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2072&q=80"
+  ],
+  "author": "Rachel Green",
+  "createdAt": "2024-12-30T11:45:00Z",
+  "updatedAt": "2024-12-30T11:45:00Z"
+},
+{
+  "_id": {
+    "$oid": "6876caa73cbd8d6407ad78d7"
+  },
+  "name": "Running Shoes Lightweight",
+  "slug": "running-shoes-lightweight",
+  "description": "Breathable running shoes with cushioning for long-distance runners",
+  "excerpt": "Lightweight shoes designed for optimal running performance",
+  "price": 250000,
+  "tags": [
+    "shoes",
+    "running",
+    "fitness",
+    "lightweight",
+    "sportswear"
+  ],
+  "thumbnail": "https://images.unsplash.com/photo-1600585154216-60ae5a2295b0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2056&q=80",
+  "images": [
+    "https://images.unsplash.com/photo-1600585154216-60ae5a2295b0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2056&q=80",
+    "https://images.unsplash.com/photo-1542291026-7eec264c27ff?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+    "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+    "https://images.unsplash.com/photo-1593376854406-03a511b20f0d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+  ],
+  "author": "Thomas Clark",
+  "createdAt": "2024-12-29T09:00:00Z",
+  "updatedAt": "2024-12-29T09:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "6876caa73cbd8d6407ad78d8"
+  },
+  "name": "Portable Bluetooth Speaker",
+  "slug": "portable-bluetooth-speaker",
+  "description": "Compact speaker with 360-degree sound and waterproof design",
+  "excerpt": "Portable speaker perfect for outdoor adventures",
+  "price": 130000,
+  "tags": [
+    "electronics",
+    "audio",
+    "bluetooth",
+    "portable",
+    "waterproof"
+  ],
+  "thumbnail": "https://images.unsplash.com/photo-1501854140801-50d01698950b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+  "images": [
+    "https://images.unsplash.com/photo-1501854140801-50d01698950b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+    "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+    "https://images.unsplash.com/photo-1593376854406-03a511b20f0d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+  ],
+  "author": "Laura Adams",
+  "createdAt": "2024-12-28T14:30:00Z",
+  "updatedAt": "2024-12-28T14:30:00Z"
+},
+{
+  "_id": {
+    "$oid": "6876caa73cbd8d6407ad78d9"
+  },
+  "name": "Ergonomic Office Chair",
+  "slug": "ergonomic-office-chair",
+  "description": "Adjustable office chair with lumbar support and breathable mesh",
+  "excerpt": "Comfortable chair for long hours of work",
+  "price": 750000,
+  "tags": [
+    "furniture",
+    "office",
+    "ergonomic",
+    "chair",
+    "comfort"
+  ],
+  "thumbnail": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+  "images": [
+    "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+    "https://images.unsplash.com/photo-1593376854406-03a511b20f0d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+    "https://images.unsplash.com/photo-1523381294911-8d30d98e1ba9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+    "https://images.unsplash.com/photo-1600585154216-60ae5a2295b0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2056&q=80"
+  ],
+  "author": "Daniel White",
+  "createdAt": "2024-12-27T10:15:00Z",
+  "updatedAt": "2024-12-27T10:15:00Z"
+},
+{
+  "_id": {
+    "$oid": "6876caa73cbd8d6407ad78da"
+  },
+  "name": "Digital Kitchen Scale",
+  "slug": "digital-kitchen-scale",
+  "description": "Precise digital scale with tare function for baking and cooking",
+  "excerpt": "Accurate tool for your kitchen measurements",
+  "price": 65000,
+  "tags": [
+    "kitchenware",
+    "digital",
+    "scale",
+    "cooking",
+    "baking"
+  ],
+  "thumbnail": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+  "images": [
+    "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+    "https://images.unsplash.com/photo-1593376854406-03a511b20f0d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+    "https://images.unsplash.com/photo-1523381294911-8d30d98e1ba9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+  ],
+  "author": "Sophie Turner",
+  "createdAt": "2024-12-26T13:45:00Z",
+  "updatedAt": "2024-12-26T13:45:00Z"
+},
+{
+  "_id": {
+    "$oid": "6876caa73cbd8d6407ad78db"
+  },
+  "name": "Travel Backpack",
+  "slug": "travel-backpack",
+  "description": "Water-resistant backpack with multiple compartments for travel",
+  "excerpt": "Durable backpack for all your travel needs",
+  "price": 300000,
+  "tags": [
+    "bags",
+    "travel",
+    "backpack",
+    "water-resistant",
+    "accessories"
+  ],
+  "thumbnail": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2129&q=80",
+  "images": [
+    "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2129&q=80",
+    "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+    "https://images.unsplash.com/photo-1593376854406-03a511b20f0d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+    "https://images.unsplash.com/photo-1523381294911-8d30d98e1ba9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+  ],
+  "author": "Matthew Lewis",
+  "createdAt": "2024-12-25T09:30:00Z",
+  "updatedAt": "2024-12-25T09:30:00Z"
+},
+{
+  "_id": {
+    "$oid": "6876caa73cbd8d6407ad78dc"
+  },
+  "name": "LED Desk Lamp",
+  "slug": "led-desk-lamp",
+  "description": "Adjustable LED lamp with touch control and dimming options",
+  "excerpt": "Modern desk lamp for reading and work",
+  "price": 90000,
+  "tags": [
+    "electronics",
+    "lamp",
+    "led",
+    "desk",
+    "lighting"
+  ],
+  "thumbnail": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+  "images": [
+    "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+    "https://images.unsplash.com/photo-1593376854406-03a511b20f0d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+    "https://images.unsplash.com/photo-1523381294911-8d30d98e1ba9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+    "https://images.unsplash.com/photo-1600585154216-60ae5a2295b0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2056&q=80"
+  ],
+  "author": "Emily Scott",
+  "createdAt": "2024-12-24T15:00:00Z",
+  "updatedAt": "2024-12-24T15:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "6876caa73cbd8d6407ad78dd"
+  },
+  "name": "Stainless Steel Cookware Set",
+  "slug": "stainless-steel-cookware-set",
+  "description": "Set of 5 stainless steel pots and pans with glass lids",
+  "excerpt": "Durable cookware set for professional cooking",
+  "price": 600000,
+  "tags": [
+    "kitchenware",
+    "cookware",
+    "stainless-steel",
+    "cooking",
+    "pots"
+  ],
+  "thumbnail": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+  "images": [
+    "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+    "https://images.unsplash.com/photo-1593376854406-03a511b20f0d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+    "https://images.unsplash.com/photo-1523381294911-8d30d98e1ba9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+    "https://images.unsplash.com/photo-1600585154216-60ae5a2295b0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2056&q=80"
+  ],
+  "author": "John Smith",
+  "createdAt": "2024-12-23T11:30:00Z",
+  "updatedAt": "2024-12-23T11:30:00Z"
+},
+{
+  "_id": {
+    "$oid": "6876caa73cbd8d6407ad78de"
+  },
+  "name": "Wall Art Canvas",
+  "slug": "wall-art-canvas",
+  "description": "Set of 3 abstract canvas prints for modern home decor",
+  "excerpt": "Stylish wall art to enhance your living space",
+  "price": 200000,
+  "tags": [
+    "home-decor",
+    "art",
+    "canvas",
+    "abstract",
+    "wall-art"
+  ],
+  "thumbnail": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+  "images": [
+    "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+    "https://images.unsplash.com/photo-1593376854406-03a511b20f0d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+    "https://images.unsplash.com/photo-1523381294911-8d30d98e1ba9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+  ],
+  "author": "Olivia Taylor",
+  "createdAt": "2024-12-22T14:00:00Z",
+  "updatedAt": "2024-12-22T14:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "6876caa73cbd8d6407ad78df"
+  },
+  "name": "USB-C Hub Adapter",
+  "slug": "usb-c-hub-adapter",
+  "description": "7-in-1 USB-C hub with HDMI, USB, and SD card slots",
+  "excerpt": "Versatile adapter for your laptop or tablet",
+  "price": 120000,
+  "tags": [
+    "electronics",
+    "usb-c",
+    "hub",
+    "adapter",
+    "technology"
+  ],
+  "thumbnail": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+  "images": [
+    "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+    "https://images.unsplash.com/photo-1593376854406-03a511b20f0d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+    "https://images.unsplash.com/photo-1523381294911-8d30d98e1ba9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+    "https://images.unsplash.com/photo-1600585154216-60ae5a2295b0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2056&q=80"
+  ],
+  "author": "Ethan Miller",
+  "createdAt": "2024-12-21T10:30:00Z",
+  "updatedAt": "2024-12-21T10:30:00Z"
+},
+{
+  "_id": {
+    "$oid": "6876caa73cbd8d6407ad78e0"
+  },
+  "name": "Memory Foam Pillow",
+  "slug": "memory-foam-pillow",
+  "description": "Orthopedic memory foam pillow for neck and spine support",
+  "excerpt": "Comfortable pillow for better sleep",
+  "price": 150000,
+  "tags": [
+    "bedding",
+    "pillow",
+    "memory-foam",
+    "orthopedic",
+    "sleep"
+  ],
+  "thumbnail": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+  "images": [
+    "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+    "https://images.unsplash.com/photo-1593376854406-03a511b20f0d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+    "https://images.unsplash.com/photo-1523381294911-8d30d98e1ba9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+  ],
+  "author": "Hannah Baker",
+  "createdAt": "2024-12-20T13:00:00Z",
+  "updatedAt": "2024-12-20T13:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "6876caa73cbd8d6407ad78e1"
+  },
+  "name": "Electric Toothbrush",
+  "slug": "electric-toothbrush",
+  "description": "Rechargeable toothbrush with multiple brushing modes",
+  "excerpt": "Advanced oral care with a rechargeable design",
+  "price": 180000,
+  "tags": [
+    "health",
+    "oral-care",
+    "electric",
+    "toothbrush",
+    "hygiene"
+  ],
+  "thumbnail": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+  "images": [
+    "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+    "https://images.unsplash.com/photo-1593376854406-03a511b20f0d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+    "https://images.unsplash.com/photo-1523381294911-8d30d98e1ba9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+    "https://images.unsplash.com/photo-1600585154216-60ae5a2295b0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2056&q=80"
+  ],
+  "author": "Jacob Young",
+  "createdAt": "2024-12-19T09:45:00Z",
+  "updatedAt": "2024-12-19T09:45:00Z"
+},
+{
+  "_id": {
+    "$oid": "6876caa73cbd8d6407ad78e2"
+  },
+  "name": "Hiking Boots Waterproof",
+  "slug": "hiking-boots-waterproof",
+  "description": "Rugged waterproof boots with ankle support for hiking",
+  "excerpt": "Durable boots for outdoor adventures",
+  "price": 350000,
+  "tags": [
+    "shoes",
+    "hiking",
+    "waterproof",
+    "outdoor",
+    "boots"
+  ],
+  "thumbnail": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+  "images": [
+    "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+    "https://images.unsplash.com/photo-1593376854406-03a511b20f0d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+    "https://images.unsplash.com/photo-1523381294911-8d30d98e1ba9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+  ],
+  "author": "Charlotte Evans",
+  "createdAt": "2024-12-18T15:15:00Z",
+  "updatedAt": "2024-12-18T15:15:00Z"
+},
+{
+  "_id": {
+    "$oid": "6876caa73cbd8d6407ad78e3"
+  },
+  "name": "Coffee Grinder Manual",
+  "slug": "coffee-grinder-manual",
+  "description": "Hand-operated coffee grinder with ceramic burrs",
+  "excerpt": "Perfect tool for freshly ground coffee",
+  "price": 90000,
+  "tags": [
+    "kitchenware",
+    "coffee",
+    "grinder",
+    "manual",
+    "brewing"
+  ],
+  "thumbnail": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+  "images": [
+    "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+    "https://images.unsplash.com/photo-1593376854406-03a511b20f0d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+    "https://images.unsplash.com/photo-1523381294911-8d30d98e1ba9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+  ],
+  "author": "William Harris",
+  "createdAt": "2024-12-17T11:00:00Z",
+  "updatedAt": "2024-12-17T11:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "6876caa73cbd8d6407ad78e4"
+  },
+  "name": "Notebook Leather Cover",
+  "slug": "notebook-leather-cover",
+  "description": "Premium leather cover for A5 notebooks with pen holder",
+  "excerpt": "Elegant cover for your daily journaling",
+  "price": 110000,
+  "tags": [
+    "stationery",
+    "leather",
+    "notebook",
+    "journal",
+    "accessories"
+  ],
+  "thumbnail": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+  "images": [
+    "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+    "https://images.unsplash.com/photo-1593376854406-03a511b20f0d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+    "https://images.unsplash.com/photo-1523381294911-8d30d98e1ba9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+  ],
+  "author": "Grace Martin",
+  "createdAt": "2024-12-16T14:30:00Z",
+  "updatedAt": "2024-12-16T14:30:00Z"
+},
+{
+  "_id": {
+    "$oid": "6876caa73cbd8d6407ad78e5"
+  },
+  "name": "Smart Watch Fitness Tracker",
+  "slug": "smart-watch-fitness-tracker",
+  "description": "Smartwatch with heart rate monitor and step tracking",
+  "excerpt": "Track your fitness with this stylish smartwatch",
+  "price": 300000,
+  "tags": [
+    "electronics",
+    "smartwatch",
+    "fitness",
+    "tracker",
+    "health"
+  ],
+  "thumbnail": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+  "images": [
+    "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+    "https://images.unsplash.com/photo-1593376854406-03a511b20f0d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+    "https://images.unsplash.com/photo-1523381294911-8d30d98e1ba9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+    "https://images.unsplash.com/photo-1600585154216-60ae5a2295b0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2056&q=80"
+  ],
+  "author": "James Anderson",
+  "createdAt": "2024-12-15T10:00:00Z",
+  "updatedAt": "2024-12-15T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "6876caa73cbd8d6407ad78e6"
+  },
+  "name": "Silicone Baking Mat",
+  "slug": "silicone-baking-mat",
+  "description": "Non-stick silicone mat for baking and pastry making",
+  "excerpt": "Reusable mat for perfect baking results",
+  "price": 60000,
+  "tags": [
+    "kitchenware",
+    "baking",
+    "silicone",
+    "mat",
+    "cooking"
+  ],
+  "thumbnail": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+  "images": [
+    "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+    "https://images.unsplash.com/photo-1593376854406-03a511b20f0d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+    "https://images.unsplash.com/photo-1523381294911-8d30d98e1ba9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+  ],
+  "author": "Lily Parker",
+  "createdAt": "2024-12-14T12:30:00Z",
+  "updatedAt": "2024-12-14T12:30:00Z"
+},
+{
+  "_id": {
+    "$oid": "6876caa73cbd8d6407ad78e7"
+  },
+  "name": "Foldable Camping Chair",
+  "slug": "foldable-camping-chair",
+  "description": "Lightweight foldable chair with carrying bag for camping",
+  "excerpt": "Portable chair for outdoor relaxation",
+  "price": 120000,
+  "tags": [
+    "outdoor",
+    "camping",
+    "chair",
+    "foldable",
+    "furniture"
+  ],
+  "thumbnail": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+  "images": [
+    "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+    "https://images.unsplash.com/photo-1593376854406-03a511b20f0d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+    "https://images.unsplash.com/photo-1523381294911-8d30d98e1ba9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+    "https://images.unsplash.com/photo-1600585154216-60ae5a2295b0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2056&q=80"
+  ],
+  "author": "Henry Moore",
+  "createdAt": "2024-12-13T09:15:00Z",
+  "updatedAt": "2024-12-13T09:15:00Z"
+},
+{
+  "_id": {
+    "$oid": "6876caa73cbd8d6407ad78e8"
+  },
+  "name": "Reusable Straw Set",
+  "slug": "reusable-straw-set",
+  "description": "Set of 4 stainless steel straws with cleaning brush",
+  "excerpt": "Eco-friendly alternative to plastic straws",
+  "price": 40000,
+  "tags": [
+    "kitchenware",
+    "straw",
+    "reusable",
+    "eco-friendly",
+    "stainless-steel"
+  ],
+  "thumbnail": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+  "images": [
+    "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+    "https://images.unsplash.com/photo-1593376854406-03a511b20f0d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+    "https://images.unsplash.com/photo-1523381294911-8d30d98e1ba9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+  ],
+  "author": "Isabella King",
+  "createdAt": "2024-12-12T15:45:00Z",
+  "updatedAt": "2024-12-12T15:45:00Z"
+},
+{
+  "_id": {
+    "$oid": "6876caa73cbd8d6407ad78e9"
+  },
+  "name": "Reusable Straw Set",
+  "slug": "reusable-straw-set",
+  "description": "Set of 4 stainless steel straws with cleaning brush",
+  "excerpt": "Eco-friendly alternative to plastic straws",
+  "price": 40000,
+  "tags": [
+    "kitchenware",
+    "straw",
+    "reusable",
+    "eco-friendly",
+    "stainless-steel"
+  ],
+  "thumbnail": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+  "images": [
+    "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+    "https://images.unsplash.com/photo-1593376854406-03a511b20f0d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+    "https://images.unsplash.com/photo-1523381294911-8d30d98e1ba9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+  ],
+  "author": "Isabella King",
+  "createdAt": "2024-12-12T15:45:00Z",
+  "updatedAt": "2024-12-12T15:45:00Z"
+}]

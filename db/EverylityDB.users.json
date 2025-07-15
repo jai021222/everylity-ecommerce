@@ -1,0 +1,45 @@
+[{
+  "_id": {
+    "$oid": "6876c4ba3cbd8d6407ad78a5"
+  },
+  "name": "John Doe",
+  "username": "johndoe",
+  "email": "johndoe@mail.com",
+  "password": "johndoe123"
+},
+{
+  "_id": {
+    "$oid": "6876c4ba3cbd8d6407ad78a6"
+  },
+  "name": "Karen Doe",
+  "username": "karendoe",
+  "email": "karendoe@mail.com",
+  "password": "karendoe123"
+},
+{
+  "_id": {
+    "$oid": "6876c4ba3cbd8d6407ad78a7"
+  },
+  "name": "Alice Smith",
+  "username": "alicesmith",
+  "email": "alicesmith@mail.com",
+  "password": "alicesmith123"
+},
+{
+  "_id": {
+    "$oid": "6876c4ba3cbd8d6407ad78a8"
+  },
+  "name": "Bob Johnson",
+  "username": "bobjohnson",
+  "email": "bobjohnson@mail.com",
+  "password": "bobjohnson123"
+},
+{
+  "_id": {
+    "$oid": "6876c4ba3cbd8d6407ad78a9"
+  },
+  "name": "Charlie Brown",
+  "username": "charliebrown",
+  "email": "charliebrown@mail.com",
+  "password": "charliebrown123"
+}]
