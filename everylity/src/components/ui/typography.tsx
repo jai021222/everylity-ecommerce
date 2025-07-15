@@ -1,3 +1,5 @@
+import { cn } from '@/lib/utils';
+
 interface IProps {
   children: string;
   className?: string;
@@ -39,6 +41,6 @@ export function CHeader({ children }: IProps) {
   return <h1 className="scroll-m-20 pb-2 sm:text-5xl text-3xl font-semibold tracking-tight first:mt-0">{children}</h1>;
 }
 
-export function CSmall({ children }: IProps) {
-  return <small className="text-xs leading-none font-normal">{children}</small>;
+export function CSmall({ className, ...props }: React.ComponentProps<'small'>) {
+  return <small className={cn('text-xs leading-none font-normal', className)} {...props} />;
 }
