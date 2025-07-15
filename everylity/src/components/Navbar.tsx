@@ -26,12 +26,12 @@ export default function Navbar() {
             <ul className="grid w-[200px] gap-4">
               <li>
                 <NavigationMenuLink asChild>
-                  <Link href="#" className="flex-row items-center gap-2">
+                  <Link href="/" className="flex-row items-center gap-2">
                     Home
                   </Link>
                 </NavigationMenuLink>
                 <NavigationMenuLink asChild>
-                  <Link href="#" className="flex-row items-center gap-2">
+                  <Link href="/products" className="flex-row items-center gap-2">
                     All Products
                   </Link>
                 </NavigationMenuLink>
