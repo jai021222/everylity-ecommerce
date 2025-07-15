@@ -1,44 +1,34 @@
 import { cn } from '@/lib/utils';
 
-interface IProps {
-  children: string;
-  className?: string;
+export function H1({ className, ...props }: React.ComponentProps<'h1'>) {
+  return <h1 className={cn(`scroll-m-20 text-4xl font-extrabold tracking-tight text-balance`, className)} {...props} />;
 }
 
-export function H1({ children, className }: IProps) {
+export function H2({ className, ...props }: React.ComponentProps<'h2'>) {
   return (
-    <h1 className={`scroll-m-20 text-4xl font-extrabold tracking-tight text-balance ${className ? className : ''}`}>
-      {children}
-    </h1>
+    <h2 className={cn(`scroll-m-20 pb-2 text-3xl font-semibold tracking-tight first:mt-0`, className)} {...props} />
   );
 }
 
-export function H2({ children, className }: IProps) {
+export function H3({ className, ...props }: React.ComponentProps<'h3'>) {
+  return <h3 className={cn(`scroll-m-20 text-2xl font-semibold tracking-tight`, className)} {...props} />;
+}
+
+export function H4({ className, ...props }: React.ComponentProps<'h4'>) {
+  return <h4 className={cn(`scroll-m-20 text-xl font-semibold tracking-tight`, className)} {...props} />;
+}
+
+export function P({ className, ...props }: React.ComponentProps<'p'>) {
+  return <p className={cn(`leading-7 [&:not(:first-child)]:mt-1`, className)} {...props} />;
+}
+
+export function CHeader({ className, ...props }: React.ComponentProps<'h1'>) {
   return (
-    <h2 className={`scroll-m-20 pb-2 text-3xl font-semibold tracking-tight first:mt-0 ${className ? className : ''}`}>
-      {children}
-    </h2>
+    <h1
+      className={cn('scroll-m-20 pb-2 sm:text-5xl text-3xl font-semibold tracking-tight first:mt-0', className)}
+      {...props}
+    />
   );
-}
-
-export function H3({ children, className }: IProps) {
-  return (
-    <h3 className={`scroll-m-20 text-2xl font-semibold tracking-tight ${className ? className : ''}`}>{children}</h3>
-  );
-}
-
-export function H4({ children, className }: IProps) {
-  return (
-    <h4 className={`scroll-m-20 text-xl font-semibold tracking-tight ${className ? className : ''}`}>{children}</h4>
-  );
-}
-
-export function P({ children, className }: IProps) {
-  return <p className={`leading-7 [&:not(:first-child)]:mt-1 ${className ? className : ''}`}>{children}</p>;
-}
-
-export function CHeader({ children }: IProps) {
-  return <h1 className="scroll-m-20 pb-2 sm:text-5xl text-3xl font-semibold tracking-tight first:mt-0">{children}</h1>;
 }
 
 export function CSmall({ className, ...props }: React.ComponentProps<'small'>) {
