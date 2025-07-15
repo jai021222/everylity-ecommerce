@@ -18,11 +18,11 @@ export default function LoginPage() {
             <div className="flex flex-col gap-6 mb-3">
               <div className="grid gap-2">
                 <Label htmlFor="email">Email</Label>
-                <Input id="email" type="email" required />
+                <Input className="shadow-xs" id="email" type="email" required />
               </div>
               <div className="grid gap-2">
                 <Label htmlFor="password">Password</Label>
-                <Input id="password" type="password" required />
+                <Input className="shadow-xs" id="password" type="password" required />
               </div>
             </div>
             <Button type="submit" className="w-full">
