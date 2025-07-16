@@ -1,11 +1,16 @@
+'use client';
+
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from '@/components/ui/card';
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
 import { CSmall } from '@/components/ui/typography';
+import { useRegister } from '@/handlers/authHandlers';
 
 export default function RegisterPage() {
+  const { handleChangeRegister, handleSubmitRegister, inputRegister } = useRegister();
+
   return (
     <main className="flex justify-center items-center h-screen">
       <Card className="w-full max-w-sm">
@@ -16,23 +21,51 @@ export default function RegisterPage() {
           </CardDescription>
         </CardHeader>
         <CardContent>
-          <form>
+          <form onSubmit={handleSubmitRegister}>
             <div className="flex flex-col gap-6 mb-3">
               <div className="grid gap-2">
-                <Label htmlFor="name">Full Name</Label>
-                <Input className="shadow-xs" id="name" type="text" required />
+                <Label>Full Name</Label>
+                <Input
+                  className="shadow-xs"
+                  name="name"
+                  type="text"
+                  required
+                  value={inputRegister.name}
+                  onChange={handleChangeRegister}
+                />
               </div>
               <div className="grid gap-2">
-                <Label htmlFor="username">Username</Label>
-                <Input className="shadow-xs" id="username" type="text" required />
+                <Label>Username</Label>
+                <Input
+                  className="shadow-xs"
+                  name="username"
+                  type="text"
+                  required
+                  value={inputRegister.username}
+                  onChange={handleChangeRegister}
+                />
               </div>
               <div className="grid gap-2">
-                <Label htmlFor="email">Email</Label>
-                <Input className="shadow-xs" id="email" type="email" required />
+                <Label>Email</Label>
+                <Input
+                  className="shadow-xs"
+                  name="email"
+                  type="email"
+                  required
+                  value={inputRegister.email}
+                  onChange={handleChangeRegister}
+                />
               </div>
               <div className="grid gap-2">
-                <Label htmlFor="password">Password</Label>
-                <Input className="shadow-xs" id="password" type="password" required />
+                <Label>Password</Label>
+                <Input
+                  className="shadow-xs"
+                  name="password"
+                  type="password"
+                  required
+                  value={inputRegister.password}
+                  onChange={handleChangeRegister}
+                />
               </div>
             </div>
             <Button type="submit" className="w-full">
