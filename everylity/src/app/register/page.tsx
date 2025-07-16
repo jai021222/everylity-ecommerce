@@ -29,7 +29,6 @@ export default function RegisterPage() {
                   className="shadow-xs"
                   name="name"
                   type="text"
-                  required
                   value={inputRegister.name}
                   onChange={handleChangeRegister}
                 />
@@ -40,7 +39,6 @@ export default function RegisterPage() {
                   className="shadow-xs"
                   name="username"
                   type="text"
-                  required
                   value={inputRegister.username}
                   onChange={handleChangeRegister}
                 />
@@ -51,7 +49,6 @@ export default function RegisterPage() {
                   className="shadow-xs"
                   name="email"
                   type="email"
-                  required
                   value={inputRegister.email}
                   onChange={handleChangeRegister}
                 />
@@ -62,7 +59,6 @@ export default function RegisterPage() {
                   className="shadow-xs"
                   name="password"
                   type="password"
-                  required
                   value={inputRegister.password}
                   onChange={handleChangeRegister}
                 />
