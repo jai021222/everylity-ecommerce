@@ -1,8 +1,7 @@
 import { ObjectId } from 'mongodb';
 
 export interface IPropUserLogin {
-  username?: string;
-  email?: string;
+  email: string;
   password: string;
 }
 
