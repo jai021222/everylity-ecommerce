@@ -7,14 +7,14 @@ export default function Footer() {
       <div className="w-sm">
         <H3>About Everylity</H3>
         <CSmall className="text-muted-foreground">
-          Everility is the most sophisticated e-commerce platform that ever existed. It offers the best deal and also
+          Everylity is the most sophisticated e-commerce platform that ever existed. It offers the best deal and also
           the best user experience for the user.
         </CSmall>
       </div>
       <div className="w-sm">
         <H3>Who made this?</H3>
         <CSmall className="text-muted-foreground">
-          Everlity is made with ❤️ by{' '}
+          Everylity is made with ❤️ by{' '}
           <Link className="underline" target="_blank" href={'https://wahyusattriana.com'}>
             Wahyu Sattriana
           </Link>
