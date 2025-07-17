@@ -1,1 +1,1 @@
-export const fetchRoute: string = 'http://localhost:3000/api';
+export const fetchRoute: string = process.env.NEXT_PUBLIC_BASE_URL || '';
