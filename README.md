@@ -1,4 +1,5 @@
 [![Open in Visual Studio Code](https://classroom.github.com/assets/open-in-vscode-2e0aaae1b6195c2367325f4f02e2d04e9abb55f0b24a779b69b11b9e10269abc.svg)](https://classroom.github.com/online_ide?assignment_repo_id=19935377&assignment_repo_type=AssignmentRepo)
+
 # My eCommerce App
 
 ## Tujuan Pembelajaran
@@ -23,7 +24,7 @@ Pada challenge ini, kamu diminta untuk membuat aplikasi client-server dengan det
 
 ### Halaman
 
-- [ ] Halaman Register
+- [x] Halaman Register
 - [ ] Halaman Login
 - [ ] Halaman Home
   - [ ] Banner Promo
@@ -43,7 +44,7 @@ Pada challenge ini, kamu diminta untuk membuat aplikasi client-server dengan det
 
 ### Fitur
 
-- [ ] Fitur register
+- [x] Fitur register
 - [ ] Fitur login
 - [ ] Fitur show list product
 - [ ] Fitur show detail product
