@@ -46,4 +46,10 @@ export default class Product {
 
     return { datas: products.length > 1 ? products : [] };
   }
+  static async getProductBySlug(slug: string) {
+    const collection = this.getCollection();
+    const product = await collection.findOne({ slug });
+
+    return product;
+  }
 }

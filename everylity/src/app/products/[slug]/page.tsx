@@ -3,47 +3,52 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/com
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from '@/components/ui/carousel';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
+import Image from 'next/image';
+import { IModelProduct } from '@/interfaces/models';
+import { fetchRoute } from '@/handlers/fetchRoute';
 
-const product = {
-  _id: { $oid: '6876caa73cbd8d6407ad78cb' },
-  name: 'Wireless Bluetooth Headphones',
-  slug: 'wireless-bluetooth-headphones',
-  description: 'High-quality wireless headphones with noise cancellation and 30-hour battery life',
-  excerpt: 'Premium wireless headphones with exceptional sound quality',
-  price: 299000,
-  tags: ['electronics', 'audio', 'wireless', 'headphones'],
-  thumbnail:
-    'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80',
-  images: [
-    'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80',
-    'https://images.unsplash.com/photo-1583394838336-acd977736f90?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2084&q=80',
-    'https://images.unsplash.com/photo-1484704849700-f032a568e944?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2060&q=80',
-    'https://images.unsplash.com/photo-1546435770-a3e426bf472b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2065&q=80'
-  ],
-  author: 'Michael Johnson',
-  createdAt: '2025-01-10T08:30:00Z',
-  updatedAt: '2025-01-10T08:30:00Z'
-};
+export default async function ProductBySlug(props: { params: Promise<{ slug: string }> }) {
+  const { slug } = await props.params;
+  const response = await fetch(`${fetchRoute}/products/${slug}`, {
+    method: 'GET'
+  });
 
-export default function ProductBySlug() {
+  const product: IModelProduct = await response.json();
+
   return (
     <main className="flex flex-col items-center py-8">
       <div className="flex flex-col md:flex-row gap-8 w-full max-w-4xl">
         {/* Carousel */}
-        <div className="md:w-1/2 w-full">
+        <div className="md:w-1/2 w-full mr-10">
           <Carousel className="w-full">
             <CarouselContent>
-              {product.images.map((img, idx) => (
-                <CarouselItem key={idx}>
+              <CarouselItem>
+                <div className="p-1 w-full">
+                  <Card className="overflow-hidden">
+                    <CardContent className="flex aspect-square items-center justify-center px-10">
+                      <Image
+                        src={product.thumbnail}
+                        alt={product.name}
+                        width={500}
+                        height={500}
+                        className="object-cover w-full h-96 rounded-2xl"
+                        loading="lazy"
+                      />
+                    </CardContent>
+                  </Card>
+                </div>
+              </CarouselItem>
+              {product.images.map((img, i) => (
+                <CarouselItem key={i}>
                   <div className="p-1 w-full">
                     <Card className="overflow-hidden">
-                      <CardContent className="flex aspect-square items-center justify-center p-0">
-                        <img
+                      <CardContent className="flex aspect-square items-center justify-center px-10">
+                        <Image
                           src={img}
                           alt={product.name}
                           width={500}
                           height={500}
-                          className="object-cover w-full h-full"
+                          className="object-cover w-full h-96 rounded-2xl"
                           loading="lazy"
                         />
                       </CardContent>
