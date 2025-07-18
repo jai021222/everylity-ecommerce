@@ -6,6 +6,12 @@ export async function GET(req: NextRequest) {
   try {
     const { searchParams } = req.nextUrl;
     const page = searchParams.get('page') || 1;
+    const search = searchParams.get('search') || '';
+
+    if (search) {
+      const response = await Product.searchProducts(search);
+      return Response.json(response, { status: 200 });
+    }
 
     const response = await Product.getProducts(+page);
     return Response.json(response, { status: 200 });

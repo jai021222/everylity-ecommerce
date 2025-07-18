@@ -40,4 +40,10 @@ export default class Product {
 
     return { metadata: { page, lastPage, currentData, totalData }, datas };
   }
+  static async searchProducts(search: string) {
+    const collection = this.getCollection();
+    const products = await collection.find({ name: { $regex: `${search}` } }).toArray();
+
+    return { datas: products.length > 1 ? products : [] };
+  }
 }
