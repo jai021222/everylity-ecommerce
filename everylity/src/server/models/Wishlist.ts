@@ -1,5 +1,6 @@
 import { ObjectId } from 'mongodb';
 import { getDB } from '../config/mongodb';
+import CustomError from '../helpers/customError';
 
 export default class Wishlist {
   static getCollection() {
@@ -35,5 +36,20 @@ export default class Wishlist {
       .toArray();
 
     return wishlists;
+  }
+  static async addWishlist(userId: string, productId: string) {
+    if (!userId || !productId) {
+      throw new CustomError('Invalid input', 400);
+    }
+
+    const collection = this.getCollection();
+    await collection.insertOne({
+      userId,
+      productId,
+      createdAt: new Date().toISOString(),
+      updatedAt: new Date().toISOString()
+    });
+
+    return 'Product successfully added to wishlist';
   }
 }
