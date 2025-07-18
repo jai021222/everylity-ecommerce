@@ -7,6 +7,19 @@ import Image from 'next/image';
 import { IModelProduct } from '@/interfaces/models';
 import { fetchRoute } from '@/handlers/fetchRoute';
 
+export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
+  const { slug } = await params;
+  const response = await fetch(`${fetchRoute}/products/${slug}`, {
+    method: 'GET'
+  });
+
+  const product: IModelProduct = await response.json();
+  return {
+    title: product.name,
+    description: product.description
+  };
+}
+
 export default async function ProductBySlug(props: { params: Promise<{ slug: string }> }) {
   const { slug } = await props.params;
   const response = await fetch(`${fetchRoute}/products/${slug}`, {
