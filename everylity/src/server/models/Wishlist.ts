@@ -43,13 +43,36 @@ export default class Wishlist {
     }
 
     const collection = this.getCollection();
+    const wishlist = await collection.findOne({ userId: new ObjectId(userId), productId: new ObjectId(productId) });
+    if (wishlist) {
+      throw new CustomError('Product has already added to your wishlist', 400);
+    }
+
     await collection.insertOne({
-      userId,
-      productId,
+      userId: new ObjectId(userId),
+      productId: new ObjectId(productId),
       createdAt: new Date().toISOString(),
       updatedAt: new Date().toISOString()
     });
 
     return 'Product successfully added to wishlist';
+  }
+  static async deleteWishlist(userId: string, productId: string) {
+    if (!userId || !productId) {
+      throw new CustomError('Invalid input', 400);
+    }
+
+    const collection = this.getCollection();
+    const wishlist = await collection.findOne({ userId: new ObjectId(userId), productId: new ObjectId(productId) });
+    if (!wishlist) {
+      throw new CustomError('Wishlist not found', 400);
+    }
+    if (String(wishlist.userId) !== userId) {
+      throw new CustomError('Wishlist access forbidden', 403);
+    }
+
+    await collection.deleteOne({ userId: new ObjectId(userId), productId: new ObjectId(productId) });
+
+    return 'Wishlist successfully deleted';
   }
 }
