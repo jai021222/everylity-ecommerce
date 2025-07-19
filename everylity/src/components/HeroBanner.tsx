@@ -7,6 +7,7 @@ export default function HeroBanner({ image, title }: { image: string; title: str
       <Image
         src={image}
         alt={title}
+        quality={100}
         fill
         className="h-full w-full rounded-lg object-cover dark:brightness-[0.2] dark:grayscale"
       />

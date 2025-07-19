@@ -10,7 +10,7 @@ export default function Home() {
   return (
     <main className="flex flex-col items-center px-28 w-screen gap-5">
       <Navbar />
-      <HeroBanner image="https://images.unsplash.com/photo-1588345921523-c2dcdb7f1dcd?w=800&dpr=2&q=80" title="Test" />
+      <HeroBanner image="/Everylity.png" title="Test" />
       <H1 className="text-left w-full">Most popular</H1>
 
       <ProductsContent />
