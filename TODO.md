@@ -59,16 +59,16 @@ Implementasikan CSR dan SSR pada pada halaman-halaman dan komponen-komponen yang
 - [x] Halaman register: /register
 - [x] Halaman login: /login
 - [x] Halaman home: / (SSR)
-- [ ] Halaman product: /products (CSR)
+- [x] Halaman product: /products (CSR)
   - [x] Komponen List Product (CSR)
-  - [ ] Komponen Search (CSR)
+  - [x] Komponen Search (CSR)
   - [x] Komponen Pagination (CSR)
-  - [ ] Komponen Add to Wishlist (CSR)
-- [ ] Halaman detail product: /products/:slug (SSR)
-  - [ ] Komponen Add to Wishlist (CSR)
-- [ ] Halaman wishlist: /wishlist
-  - [ ] Komponen List Wishlist (CSR)
-  - [ ] Komponen Remove Wishlist (CSR)
+  - [x] Komponen Add to Wishlist (CSR)
+- [x] Halaman detail product: /products/:slug (SSR)
+  - [x] Komponen Add to Wishlist (CSR)
+- [x] Halaman wishlist: /wishlist
+  - [x] Komponen List Wishlist (CSR)
+  - [x] Komponen Remove Wishlist (CSR)
 
 > Catatan: Disini belum perlu melakukan fetching atau request data
 
@@ -77,7 +77,7 @@ Implementasikan CSR dan SSR pada pada halaman-halaman dan komponen-komponen yang
 ### NEXT.js Route Handler
 
 - [x] Install MongoDB database pada komputer kamu atau menggunakan MongoDB Atlas
-- [ ] Lakukan wiring dan validasi terhadap halaman-halaman dan komponen-komponen yang sudah dibuat.
+- [x] Lakukan wiring dan validasi terhadap halaman-halaman dan komponen-komponen yang sudah dibuat.
   - [x] Halaman register: /register
     - [x] username:string (validation: required, unique)
     - [x] email:string (validation: required, unique, email format)
@@ -86,30 +86,30 @@ Implementasikan CSR dan SSR pada pada halaman-halaman dan komponen-komponen yang
     - [x] email:string (validation: required, email format)
     - [x] password:string (validation: required)
   - [x] Halaman home: / (SSR)
-  - [ ] Halaman product: /products
-    - [ ] Fitur List Product
-    - [ ] Fitur Search
+  - [x] Halaman product: /products
+    - [x] Fitur List Product
+    - [x] Fitur Search
     - [x] Fitur Pagination
     - [x] Untuk menerapakan infinite scroll salah satu package yang bisa digunakan: react-infinite-scroll
-  - [ ] Fitur Add to Wishlist
-    - [ ] userId: ObjectId (validation: required)
-    - [ ] productId: ObjectId (validation: required)
-  - [ ] Halaman detail product: /products/:slug
-    - [ ] Fitur Add to Wishlist
-      - [ ] userId: ObjectId (validation: required)
-      - [ ] productId: ObjectId (validation: required)
-  - [ ] Halaman Wishlist
-    - [ ] Fitur List Wishlist
-    - [ ] Fitur Remove to Wishlist
-      - [ ] userId: ObjectId (validation: required)
-      - [ ] productId: ObjectId (validation: required)
+  - [x] Fitur Add to Wishlist
+    - [x] userId: ObjectId (validation: required)
+    - [x] productId: ObjectId (validation: required)
+  - [x] Halaman detail product: /products/:slug
+    - [x] Fitur Add to Wishlist
+      - [x] userId: ObjectId (validation: required)
+      - [x] productId: ObjectId (validation: required)
+  - [x] Halaman Wishlist
+    - [x] Fitur List Wishlist
+    - [x] Fitur Remove to Wishlist
+      - [x] userId: ObjectId (validation: required)
+      - [x] productId: ObjectId (validation: required)
 
 ### NEXT.js Auth
 
 Implementasikan autentikasi pada aplikasi NEXT.js yang sudah dibuat dengan detail sebagai berikut:
 
-- [ ] Hanya user yang sudah login yang bisa menambahkan wishlist produk
-- [ ] Hanya user yang sudah login yang bisa menghapus wishlist produk
+- [x] Hanya user yang sudah login yang bisa menambahkan wishlist produk
+- [x] Hanya user yang sudah login yang bisa menghapus wishlist produk
 
 ## W2D4
 
@@ -117,7 +117,7 @@ Implementasikan autentikasi pada aplikasi NEXT.js yang sudah dibuat dengan detai
 
 Lakukan deployment pada project ini agar aplikasi bisa dilihat oleh user lain
 
-- [ ] Deploy client
+- [x] Deploy client
 
 ## Day 5 - 6
 
