@@ -30,7 +30,7 @@ export function useFetchWishlists() {
     handlerFetchWishlists();
   }, []);
 
-  return { datas, loading };
+  return { datas, loading, handlerFetchWishlists };
 }
 
 export function useAddWishlist() {
@@ -58,4 +58,30 @@ export function useAddWishlist() {
   };
 
   return { handlerAddWishlist };
+}
+
+export function useDeleteWishlist() {
+  const cookies = useCookies();
+
+  const handleDeleteWishlist = async (productId: string) => {
+    const response = await fetch(`${fetchRoute}/wishlists/${productId}`, {
+      method: 'DELETE',
+      headers: {
+        Cookie: `access_token=${cookies.get('access_token')}`
+      }
+    });
+
+    const data = await response.json();
+    if (response.ok) {
+      toast.success('Product deleted', {
+        description: data.message
+      });
+    } else {
+      toast.error('Failed', {
+        description: data.message
+      });
+    }
+  };
+
+  return { handleDeleteWishlist };
 }

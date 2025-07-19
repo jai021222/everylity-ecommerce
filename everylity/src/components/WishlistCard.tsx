@@ -9,8 +9,11 @@ import Link from 'next/link';
 import { IModelWishlist } from '@/interfaces/models';
 import Image from 'next/image';
 import { formatRupiah } from './formatting/formatRupiah';
+import { useDeleteWishlist } from '@/handlers/wishlistFetchHandlers';
 
-export default function WishlistCard({ data }: { data: IModelWishlist }) {
+export default function WishlistCard({ data, refetch }: { data: IModelWishlist; refetch: () => Promise<void> }) {
+  const { handleDeleteWishlist } = useDeleteWishlist();
+
   return (
     <Card className="w-56 py-3">
       <Link href={`/products/${data.product.slug}`}>
@@ -29,7 +32,7 @@ export default function WishlistCard({ data }: { data: IModelWishlist }) {
         <CardDescription className="col-span-2">
           <Badge variant={'outline'} className="text-blue-500 border-blue-500">
             <ReceiptText />
-            Rp. {formatRupiah(data.product.price)}
+            {formatRupiah(data.product.price)}
           </Badge>
         </CardDescription>
         <CardAction className="row-span-1">
@@ -53,7 +56,13 @@ export default function WishlistCard({ data }: { data: IModelWishlist }) {
               </Button>
             </ContextMenuTrigger>
             <ContextMenuContent>
-              <ContextMenuItem className="text-red-600 flex items-center gap-2">
+              <ContextMenuItem
+                className="text-red-600 flex items-center gap-2"
+                onClick={async () => {
+                  await handleDeleteWishlist(String(data.product._id));
+                  await refetch();
+                }}
+              >
                 <Trash2 size={16} /> Delete from wishlist
               </ContextMenuItem>
             </ContextMenuContent>

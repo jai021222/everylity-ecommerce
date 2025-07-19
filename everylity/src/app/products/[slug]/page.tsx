@@ -2,7 +2,6 @@ import { CSmall } from '@/components/ui/typography';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from '@/components/ui/carousel';
 import { Badge } from '@/components/ui/badge';
-import { Button } from '@/components/ui/button';
 import Image from 'next/image';
 import { IModelProduct } from '@/interfaces/models';
 import { fetchRoute } from '@/handlers/fetchRoute';

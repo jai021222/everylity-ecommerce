@@ -8,7 +8,11 @@ import { useFetchWishlists } from '@/handlers/wishlistFetchHandlers';
 import { IModelWishlist } from '@/interfaces/models';
 
 export default function WishlistPage() {
-  const { datas, loading }: { datas: IModelWishlist[]; loading: boolean } = useFetchWishlists();
+  const {
+    datas,
+    loading,
+    handlerFetchWishlists
+  }: { datas: IModelWishlist[]; loading: boolean; handlerFetchWishlists: () => Promise<void> } = useFetchWishlists();
 
   return (
     <main className="flex flex-col items-center">
@@ -18,7 +22,7 @@ export default function WishlistPage() {
         <H1 className="mb-6">My Wishlist</H1>
         <div className="flex flex-wrap gap-6 justify-center w-full max-w-5xl">
           {loading && <H4>Loading...</H4>}
-          {!loading && datas.map((data, i) => <WishlistCard key={i} data={data} />)}
+          {!loading && datas.map((data, i) => <WishlistCard key={i} data={data} refetch={handlerFetchWishlists} />)}
         </div>
       </div>
 
