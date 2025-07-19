@@ -6,30 +6,18 @@ import { Card, CardAction, CardContent, CardDescription, CardHeader, CardTitle }
 import { ContextMenu, ContextMenuContent, ContextMenuItem, ContextMenuTrigger } from '@/components/ui/context-menu';
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
+import { IModelWishlist } from '@/interfaces/models';
+import Image from 'next/image';
+import { formatRupiah } from './formatting/formatRupiah';
 
-export type WishlistProduct = {
-  _id: string;
-  name: string;
-  slug: string;
-  price: number;
-  thumbnail: string;
-  author: string;
-  tags?: string[];
-};
-
-type WishlistCardProps = {
-  product: WishlistProduct;
-  onDelete?: (id: string) => void;
-};
-
-export default function WishlistCard({ product, onDelete }: WishlistCardProps) {
+export default function WishlistCard({ data }: { data: IModelWishlist }) {
   return (
     <Card className="w-56 py-3">
-      <Link href={`/products/${product.slug}`}>
+      <Link href={`/products/${data.product.slug}`}>
         <CardContent className="p-4">
-          <img
-            src={product.thumbnail}
-            alt={product.name}
+          <Image
+            src={data.product.thumbnail}
+            alt={data.product.name}
             width={500}
             height={500}
             className="rounded-lg object-cover aspect-square"
@@ -37,14 +25,13 @@ export default function WishlistCard({ product, onDelete }: WishlistCardProps) {
         </CardContent>
       </Link>
       <CardHeader className="p-4">
-        <CardTitle className="mt-2">{product.name}</CardTitle>
+        <CardTitle className="mt-2">{data.product.name}</CardTitle>
         <CardDescription className="col-span-2">
           <Badge variant={'outline'} className="text-blue-500 border-blue-500">
             <ReceiptText />
-            Rp. {product.price.toLocaleString('id-ID')}
+            Rp. {formatRupiah(data.product.price)}
           </Badge>
         </CardDescription>
-        {/* Rating and author removed for wishlist card */}
         <CardAction className="row-span-1">
           <ContextMenu>
             <ContextMenuTrigger>
@@ -66,10 +53,7 @@ export default function WishlistCard({ product, onDelete }: WishlistCardProps) {
               </Button>
             </ContextMenuTrigger>
             <ContextMenuContent>
-              <ContextMenuItem
-                className="text-red-600 flex items-center gap-2"
-                onClick={() => onDelete && onDelete(product._id)}
-              >
+              <ContextMenuItem className="text-red-600 flex items-center gap-2">
                 <Trash2 size={16} /> Delete from wishlist
               </ContextMenuItem>
             </ContextMenuContent>

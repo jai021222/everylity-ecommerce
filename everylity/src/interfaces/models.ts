@@ -28,4 +28,5 @@ export interface IModelWishlist {
   productId: ObjectId;
   createdAt: string;
   updatedAt: string;
+  product: IModelProduct;
 }

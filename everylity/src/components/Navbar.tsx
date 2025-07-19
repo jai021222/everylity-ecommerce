@@ -113,7 +113,7 @@ export default function Navbar() {
                     </Link>
                   </NavigationMenuLink>
                 </li>
-                <ListItem href="/" title="Wishlist">
+                <ListItem href="/wishlist" title="Wishlist">
                   Your wishlisted products.
                 </ListItem>
                 <ListItem href="/" title="Log out">
