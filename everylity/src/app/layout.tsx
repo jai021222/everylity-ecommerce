@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { Toaster } from '@/components/ui/sonner';
+import { CookiesProvider } from 'next-client-cookies/server';
 import './globals.css';
 
 export const metadata: Metadata = {
@@ -15,7 +16,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body>
-        {children}
+        <CookiesProvider>{children}</CookiesProvider>
         <Toaster position="top-center" theme="light" />
       </body>
     </html>

@@ -51,9 +51,19 @@ export function useAddWishlist() {
         description: data.message
       });
     } else {
-      toast.error('Failed', {
-        description: data.message
-      });
+      if (data.message === 'Product has already added to your wishlist') {
+        toast.error('Failed', {
+          description: data.message
+        });
+      } else if (data.message === 'Unauthorized') {
+        toast.error('Unauthorized user', {
+          description: 'Make sure you are logged in first'
+        });
+      } else {
+        toast.error('Server error', {
+          description: 'Please try again for some time'
+        });
+      }
     }
   };
 

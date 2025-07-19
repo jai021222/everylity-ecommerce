@@ -15,9 +15,15 @@ import { Input } from '@/components/ui/input';
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import { H1 } from './ui/typography';
 import { useSearchProducts } from '@/handlers/productFetchHandlers';
+import { useCookies } from 'next-client-cookies';
+import { Button } from './ui/button';
+import { redirect } from 'next/navigation';
 
 export default function Navbar() {
   const { datas, loading, name, setName, handlerSearch } = useSearchProducts();
+
+  const cookies = useCookies();
+  const access_token = cookies.get('access_token');
 
   return (
     <>
@@ -90,38 +96,53 @@ export default function Navbar() {
             </div>
           </NavigationMenuItem>
 
-          <NavigationMenuItem>
-            <NavigationMenuTrigger>
-              <Avatar className="w-7 h-7 mr-2">
-                <AvatarImage src="https://github.com/shadcn.png" alt="@shadcn" />
-                <AvatarFallback>CN</AvatarFallback>
-              </Avatar>
-              Username
-            </NavigationMenuTrigger>
-            <NavigationMenuContent className="-ml-80">
-              <ul className="grid gap-2 md:w-[400px] lg:w-[500px] lg:grid-cols-[.75fr_1fr]">
-                <li className="row-span-3">
-                  <NavigationMenuLink asChild>
-                    <Link
-                      className="from-muted/50 to-muted flex h-full w-full flex-col justify-end rounded-md bg-linear-to-b p-6 no-underline outline-hidden select-none focus:shadow-md"
-                      href="/profile"
-                    >
-                      <div className="mt-4 mb-2 text-lg font-medium">Username</div>
-                      <p className="text-muted-foreground text-sm leading-tight">
-                        Manage your account, payment information, etc.
-                      </p>
-                    </Link>
-                  </NavigationMenuLink>
-                </li>
-                <ListItem href="/wishlist" title="Wishlist">
-                  Your wishlisted products.
-                </ListItem>
-                <ListItem href="/" title="Log out">
-                  You may have to think twice for this.
-                </ListItem>
-              </ul>
-            </NavigationMenuContent>
-          </NavigationMenuItem>
+          {access_token ? (
+            <NavigationMenuItem>
+              <NavigationMenuTrigger>
+                <Avatar className="w-7 h-7 mr-2">
+                  <AvatarImage src="https://github.com/shadcn.png" alt="@shadcn" />
+                  <AvatarFallback>CN</AvatarFallback>
+                </Avatar>
+                Profile
+              </NavigationMenuTrigger>
+              <NavigationMenuContent className="-ml-80">
+                <ul className="grid gap-2 md:w-[400px] lg:w-[500px] lg:grid-cols-[.75fr_1fr]">
+                  <li className="row-span-3">
+                    <NavigationMenuLink asChild>
+                      <Link
+                        className="from-muted/50 to-muted flex h-full w-full flex-col justify-end rounded-md bg-linear-to-b p-6 no-underline outline-hidden select-none focus:shadow-md"
+                        href="/profile"
+                      >
+                        <div className="mt-4 mb-2 text-lg font-medium">Username</div>
+                        <p className="text-muted-foreground text-sm leading-tight">
+                          Manage your account, payment information, etc.
+                        </p>
+                      </Link>
+                    </NavigationMenuLink>
+                  </li>
+                  <ListItem href="/wishlist" title="Wishlist">
+                    Your wishlisted products.
+                  </ListItem>
+                  <ListItem
+                    onClick={() => {
+                      cookies.remove('access_token');
+                      redirect('/login');
+                    }}
+                    href="/login"
+                    title="Log out"
+                  >
+                    You may have to think twice for this.
+                  </ListItem>
+                </ul>
+              </NavigationMenuContent>
+            </NavigationMenuItem>
+          ) : (
+            <NavigationMenuItem>
+              <Link href={'/login'}>
+                <Button variant={'outline'}>Login</Button>
+              </Link>
+            </NavigationMenuItem>
+          )}
         </NavigationMenuList>
       </NavigationMenu>
     </>
