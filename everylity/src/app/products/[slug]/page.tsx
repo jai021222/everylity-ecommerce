@@ -6,6 +6,7 @@ import { Button } from '@/components/ui/button';
 import Image from 'next/image';
 import { IModelProduct } from '@/interfaces/models';
 import { fetchRoute } from '@/handlers/fetchRoute';
+import AddToWishlistButton from '@/components/AddToWishlistButton';
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
@@ -92,9 +93,7 @@ export default async function ProductBySlug(props: { params: Promise<{ slug: str
             <CardContent className="p-0 flex flex-col gap-4">
               <div className="mb-4 text-gray-700 text-base leading-relaxed">{product.description}</div>
               <CSmall className="text-gray-400 mb-2">By {product.author}</CSmall>
-              <Button variant="outline" className="w-full max-w-xs mt-2 self-start">
-                Add to Wishlist
-              </Button>
+              <AddToWishlistButton productId={String(product._id)} />
             </CardContent>
           </Card>
         </div>

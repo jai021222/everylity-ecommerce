@@ -10,8 +10,11 @@ import Link from 'next/link';
 import { IModelProduct } from '@/interfaces/models';
 import { formatRupiah } from './formatting/formatRupiah';
 import Image from 'next/image';
+import { useAddWishlist } from '@/handlers/wishlistFetchHandlers';
 
 export default function ProductCard({ data }: { data: IModelProduct }) {
+  const { handlerAddWishlist } = useAddWishlist();
+
   return (
     <Card className="w-56 py-3">
       <Link href={`/products/${data.slug}`}>
@@ -61,7 +64,7 @@ export default function ProductCard({ data }: { data: IModelProduct }) {
               </Button>
             </ContextMenuTrigger>
             <ContextMenuContent>
-              <ContextMenuItem>Add to wishlist</ContextMenuItem>
+              <ContextMenuItem onClick={() => handlerAddWishlist(String(data._id))}>Add to wishlist</ContextMenuItem>
               <ContextMenuItem>Not interested</ContextMenuItem>
             </ContextMenuContent>
           </ContextMenu>
